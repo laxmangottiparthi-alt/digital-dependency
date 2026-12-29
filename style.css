@@ -1,0 +1,20 @@
+/* Theme: blue, purple and white */
+:root { --blue:#2456e6; --purple:#7437d8; --bs-body-bg:#f7f7ff; }
+[data-bs-theme="dark"] { --bs-body-bg:#12132b; }
+.navbar, .hero, footer { background:linear-gradient(120deg,var(--blue),var(--purple)); color:#fff; }
+.hero { border-radius:1.5rem; padding:2rem 1rem; margin-inline:0; }
+.hero h1 { font-size:clamp(2.2rem,6vw,4rem); font-weight:800; }
+h1,h2 { font-weight:700; }
+.card { border-color:rgba(116,55,216,.25); border-radius:1rem; }
+article.card { transition:transform .2s; }
+article.card:hover { transform:translateY(-4px); }
+.icon { font-size:2rem; color:var(--purple); }
+.btn-primary { --bs-btn-bg:var(--purple); --bs-btn-border-color:var(--purple); --bs-btn-hover-bg:var(--blue); --bs-btn-active-bg:var(--blue); }
+.progress-bar { background:var(--purple); transition:width .5s; }
+/* Wellness score ring */
+.ring { --p:0; width:170px; height:170px; margin:auto; border-radius:50%; display:grid; place-items:center;
+  background:radial-gradient(closest-side,#35269f 78%,transparent 80%),conic-gradient(#fff calc(var(--p)*1%),#ffffff40 0); }
+.ring strong { font-size:3rem; }
+.narrow { max-width:560px; }
+#timer { font-size:clamp(4rem,18vw,7rem); font-weight:800; font-variant-numeric:tabular-nums; color:var(--purple); }
+@media (prefers-reduced-motion:reduce) { * { transition:none !important; } }
