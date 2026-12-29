@@ -1,0 +1,50 @@
+/* Digital Dependency — soft lavender aesthetic theme */
+:root {
+  color-scheme: light;
+  --ink: #302b43;
+  --muted: #77718a;
+  --lavender: #8066c9;
+  --lavender-deep: #674bb5;
+  --pink: #e7a9c8;
+  --blue: #9ab8e8;
+  --mint: #a8d8ca;
+  --surface: rgba(255,255,255,.86);
+  --line: rgba(111, 91, 158, .15);
+  --bs-body-bg: #f8f6fc;
+  --bs-body-color: var(--ink);
+  --bs-primary: var(--lavender);
+  --bs-primary-rgb: 128,102,201;
+  --bs-link-color: #7257b8;
+  --bs-link-hover-color: #523a98;
+}
+
+* { box-sizing: border-box; }
+
+body {
+  min-height: 100vh;
+  color: var(--ink);
+  background:
+    radial-gradient(ellipse at 8% 5%, rgba(231,169,200,.25), transparent 34rem),
+    radial-gradient(ellipse at 92% 18%, rgba(154,184,232,.28), transparent 34rem),
+    linear-gradient(145deg, #fbf9ff 0%, #f4f0fb 52%, #f9f6fb 100%);
+  font-family: Inter, "Segoe UI", Roboto, Arial, sans-serif;
+  line-height: 1.65;
+}
+
+h1, h2, h3, .navbar-brand {
+  color: #332c4b;
+  letter-spacing: -.035em;
+  font-weight: 750;
+}
+h1 { margin-bottom: 1.15rem; }
+h2 { margin: 1.5rem 0 1rem; font-size: clamp(1.45rem, 3vw, 2rem); }
+h3 { letter-spacing: -.02em; }
+p, li { color: #5e5870; }
+
+.container { max-width: 1120px; }
+
+/* Navigation */
+.navbar {
+  padding: .9rem 0;
+  background: rgba(255,255,255,.82) !important;
+  border-bottom: 1px solid rgba(111,91,158,.12);
